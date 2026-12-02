@@ -1,6 +1,6 @@
 [package]
 name = "nlink-nft"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Minimal zero-dependency Netlink client for Linux nf_tables"
 license = "MIT OR Apache-2.0"
