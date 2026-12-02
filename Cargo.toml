@@ -1,0 +1,13 @@
+[package]
+name = "nlink-nft"
+version = "0.1.0"
+edition = "2024"
+description = "Minimal zero-dependency Netlink client for Linux nf_tables"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["netlink", "nftables", "firewall", "linux", "netfilter"]
+categories = ["os::linux-apis", "network-programming"]
+
+[dependencies]
+thiserror = "2.0"
+libc = "0.2"
