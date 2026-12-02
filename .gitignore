@@ -4,6 +4,7 @@ target/
 __pycache__
 *.pyc
 /artifacts
+/skills
 
 # JetBrains IDEA
 .idea/
